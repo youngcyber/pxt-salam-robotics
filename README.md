@@ -12,6 +12,8 @@ MakeCode blocks for line-following robots with a BBC micro:bit V2, the DFRobot m
 2. Choose **Extensions**, paste the GitHub address of this repository, and select it.
 3. The **Salam Robotics** category appears. The DFRobot motor extension is added automatically.
 
+The blocks include Thai texts, but the micro:bit editor does not offer Thai as a language yet, so they appear in English.
+
 ## Hardware and wiring
 
 | Part | Connection |
@@ -225,11 +227,11 @@ This compiles the extension with the MakeCode compiler, checks the Thai texts, r
 - [ ] Turn speed, roll-in time and 90° time
 - [ ] Gap crossing
 - [ ] Motor and driver temperature after several runs
-- [ ] Opening, editing and saving the blocks in the MakeCode web editor, in English and Thai
 
 ## เริ่มต้นใช้งานภาษาไทย
 
 1. เปิด makecode.microbit.org สร้างโปรเจกต์ เลือก **ส่วนขยาย (Extensions)** แล้ววางที่อยู่ GitHub ของโปรเจกต์นี้
+   (เว็บ MakeCode ของ micro:bit ยังไม่มีภาษาไทยให้เลือก บล็อกจึงแสดงเป็นภาษาอังกฤษ)
 2. ต่อมอเตอร์ซ้ายที่ M1 มอเตอร์ขวาที่ M2 เซนเซอร์ซ้ายที่ P1 เซนเซอร์ขวาที่ P2
 3. จ่ายไฟให้เซนเซอร์จากแถว P0-P16 (3.3V) เท่านั้น **ห้ามใช้แถวเซอร์โว S1-S8** เพราะเป็นไฟ 5V
 4. ไฟเข้าบอร์ดต้องเป็น 5V จากวงจรแปลงไฟ ห้ามต่อถ่าน 18650 สองก้อนอนุกรมเข้าบอร์ดโดยตรง

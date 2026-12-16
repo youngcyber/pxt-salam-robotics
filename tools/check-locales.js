@@ -26,6 +26,10 @@ const params = s => (s.replace(/\\\\?%/g, "").match(/%\w+/g) || []).sort().join(
         ids.add(a.blockId)
         if (strings[key] && params(strings[key]) != params(a.block)) bad.push(`parameters differ: ${key}`)
         if (a._def.parameters.length != (sym.parameters || []).length) bad.push(`block does not show every parameter: ${name}`)
+        // The editor silently ignores an enum default without its full name.
+        for (const [param, value] of Object.entries(a.paramDefl || {})) {
+            if (/^[A-Za-z]\w*\./.test(value) && !api[value]) bad.push(`unknown default ${value} for ${param}: ${name}`)
+        }
         if (!docs[name]) bad.push(`no Thai tooltip: ${name}`)
         used.add(`{id:group}${a.group}`)
         if (!strings[`{id:group}${a.group}`]) bad.push(`no Thai group: ${a.group}`)

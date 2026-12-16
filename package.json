@@ -1,6 +1,6 @@
 {
     "name": "pxt-salam-robotics",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "private": true,
     "description": "Development tools only. The extension itself is described by pxt.json.",
     "license": "MIT",

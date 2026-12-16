@@ -19,11 +19,11 @@ namespace salamRobotics {
 
     /**
      * Choose the motor terminals. The two ports must be different.
-     * @param left terminal of the left motor, eg: MotorPort.M1
-     * @param right terminal of the right motor, eg: MotorPort.M2
+     * @param left terminal of the left motor, eg: salamRobotics.MotorPort.M1
+     * @param right terminal of the right motor, eg: salamRobotics.MotorPort.M2
      */
     //% blockId=salam_set_ports block="set motors left %left right %right"
-    //% left.defl=MotorPort.M1 right.defl=MotorPort.M2
+    //% left.defl=salamRobotics.MotorPort.M1 right.defl=salamRobotics.MotorPort.M2
     //% group="Setup" weight=95
     export function setMotorPorts(left: MotorPort, right: MotorPort): void {
         salamCore.setPorts(left, right)
@@ -652,10 +652,10 @@ namespace salamRobotics {
 
     /**
      * Choose how the navigation blocks follow the line.
-     * @param mode control method, eg: FollowMode.PD
+     * @param mode control method, eg: salamRobotics.FollowMode.PD
      */
     //% blockId=salam_nav_mode block="navigate with %mode"
-    //% mode.defl=FollowMode.PD
+    //% mode.defl=salamRobotics.FollowMode.PD
     //% group="Navigation" weight=100
     export function setNavigationMode(mode: FollowMode): void {
         salamCore.setMode(mode)
