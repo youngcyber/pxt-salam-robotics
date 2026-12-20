@@ -43,10 +43,10 @@ namespace salamRobotics {
     /**
      * Choose the analog pins of the two sensors.
      * @param left pin of the left sensor, eg: AnalogPin.P0
-     * @param right pin of the right sensor, eg: AnalogPin.P1
+     * @param right pin of the right sensor, eg: AnalogPin.P2
      */
     //% blockId=salam_set_pins block="set sensors left %left right %right"
-    //% left.defl=AnalogPin.P0 right.defl=AnalogPin.P1
+    //% left.defl=AnalogPin.P0 right.defl=AnalogPin.P2
     //% group="Setup" weight=85
     export function setSensorPins(left: AnalogPin, right: AnalogPin): void {
         salamCore.setPins(left, right)

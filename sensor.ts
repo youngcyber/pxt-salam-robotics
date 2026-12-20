@@ -2,7 +2,7 @@
 
 namespace salamCore {
     export let leftPin: AnalogPin = AnalogPin.P0
-    export let rightPin: AnalogPin = AnalogPin.P1
+    export let rightPin: AnalogPin = AnalogPin.P2
     /** Normalized value above this counts as black. */
     export let blackThreshold = 500
     /** 0 = no filter; otherwise the weight in % of the previous value. */
