@@ -48,7 +48,7 @@ class Robot {
             AnalogPin: { P0: 100, P1: 101, P2: 102 },
             NumberFormat: { UInt8BE: 1 },
             pins: {
-                analogReadPin: p => { self.advance(60); return self.readSensor(p == 101 ? 0 : 1) },
+                analogReadPin: p => { self.advance(60); return self.readSensor(p == 100 ? 0 : 1) },
                 createBuffer: n => new Uint8Array(n),
                 i2cWriteBuffer: (a, b) => self.i2c(a, b),
                 i2cWriteNumber: () => {}, i2cReadNumber: () => 0,

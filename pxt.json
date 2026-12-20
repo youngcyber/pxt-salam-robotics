@@ -1,6 +1,6 @@
 {
     "name": "salam-robotics",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Line-following robot blocks for micro:bit V2 and DFRobot DFR0548: calibration, If-Else, P, PD, adaptive speed, junctions, turns, gaps and missions.",
     "license": "MIT",
     "dependencies": {

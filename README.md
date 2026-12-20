@@ -20,8 +20,8 @@ The blocks include Thai texts, but the micro:bit editor does not offer Thai as a
 | --- | --- |
 | Left motor (N20, 6 V, 300 RPM, 43 mm wheel) | M1: red to M1+, black to M1- |
 | Right motor | M2: red to M2+, black to M2- |
-| Left sensor (RPR220 module) | signal to **P1**, with 3V3 and GND from the same row |
-| Right sensor | signal to **P2**, with 3V3 and GND from the same row |
+| Left sensor (RPR220 module) | signal to **P0**, with 3V3 and GND from the same row |
+| Right sensor | signal to **P1**, with 3V3 and GND from the same row |
 | Power | regulated 5 V to the board's power input |
 
 From the official DFR0548 V2.0 schematic:
@@ -186,7 +186,7 @@ stateDiagram-v2
 | Problem | Try |
 | --- | --- |
 | Robot does not move at all | Is calibration valid? Is the mission in ERROR? Is the board's power switch on? |
-| Robot turns away from the line | Run the motor test first. Then check that the left sensor is on P1. |
+| Robot turns away from the line | Run the motor test first. Then check that the left sensor is on P0. |
 | Robot drifts on a straight | Change `set motor trim` in steps of 2 |
 | Wheels hum but do not turn | Raise `set minimum motor speed` until they just turn |
 | Junctions counted twice | Raise the lock time |
@@ -232,7 +232,7 @@ This compiles the extension with the MakeCode compiler, checks the Thai texts, r
 
 1. เปิด makecode.microbit.org สร้างโปรเจกต์ เลือก **ส่วนขยาย (Extensions)** แล้ววางที่อยู่ GitHub ของโปรเจกต์นี้
    (เว็บ MakeCode ของ micro:bit ยังไม่มีภาษาไทยให้เลือก บล็อกจึงแสดงเป็นภาษาอังกฤษ)
-2. ต่อมอเตอร์ซ้ายที่ M1 มอเตอร์ขวาที่ M2 เซนเซอร์ซ้ายที่ P1 เซนเซอร์ขวาที่ P2
+2. ต่อมอเตอร์ซ้ายที่ M1 มอเตอร์ขวาที่ M2 เซนเซอร์ซ้ายที่ P0 เซนเซอร์ขวาที่ P1
 3. จ่ายไฟให้เซนเซอร์จากแถว P0-P16 (3.3V) เท่านั้น **ห้ามใช้แถวเซอร์โว S1-S8** เพราะเป็นไฟ 5V
 4. ไฟเข้าบอร์ดต้องเป็น 5V จากวงจรแปลงไฟ ห้ามต่อถ่าน 18650 สองก้อนอนุกรมเข้าบอร์ดโดยตรง
 5. วางเซนเซอร์ให้เส้นอยู่ **ระหว่าง** เซนเซอร์สองตัว เส้นกว้าง 20 มม. ให้ห่างกันประมาณ 32-40 มม.
