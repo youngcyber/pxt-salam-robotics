@@ -47,7 +47,10 @@ input.onButtonPressed(Button.B, function () {
     }
     if (ok && firstCorner <= 3 && lastCorner >= 3) {
         step = 3
+        // Long straight before corner 3: ignore corners longer, so a swing after corner 2 is not taken for a corner
+        salamRobotics.configureCorner(3, 900)
         salamRobotics.turnAtCorner(salamRobotics.Side.Left, 5000)
+        salamRobotics.configureCorner(3, 400)
         ok = salamRobotics.navigationSucceeded()
     }
     // Corner 4: left at the T, before the dead end (checkpoint 5)
@@ -63,7 +66,10 @@ input.onButtonPressed(Button.B, function () {
     }
     if (ok && firstCorner <= 6 && lastCorner >= 6) {
         step = 6
+        // Long straight before corner 6: the same as before corner 3
+        salamRobotics.configureCorner(3, 900)
         salamRobotics.turnAtCorner(salamRobotics.Side.Left, 5000)
+        salamRobotics.configureCorner(3, 400)
         ok = salamRobotics.navigationSucceeded()
     }
     // Checkpoint 6 and Finish
